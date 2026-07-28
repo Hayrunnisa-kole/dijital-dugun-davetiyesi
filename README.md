@@ -1,6 +1,5 @@
 # 💌 Dijital Düğün Davetiyesi (Digital Wedding Invitation)
-
-Instagram Reels konseptinden esinlenilmiş; lüks **3D zarf açılış animasyonu (POV)**, **altın mühür**, **canlı düzenleme paneli (Live Customizer)**, **müzik çalar**, **geri sayım sayacı**, **LCV katılım formu** ve **harita entegrasyonu** içeren modern web davetiye şablonu.
+lüks **3D zarf açılış animasyonu (POV)**, **altın mühür**, **canlı düzenleme paneli (Live Customizer)**, **müzik çalar**, **geri sayım sayacı**, **LCV katılım formu** ve **harita entegrasyonu** içeren modern web davetiye şablonu.
 
 ![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite)
