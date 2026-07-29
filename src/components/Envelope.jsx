@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Sparkles, Heart } from 'lucide-react';
+import { Sparkles, Heart } from 'lucide-react';
 import { startAudio } from './AudioSynthesizer';
 
 export default function Envelope({ isOpen, onOpen, data }) {

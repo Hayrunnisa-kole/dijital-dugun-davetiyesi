@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import confetti from 'canvas-confetti';
-import { CheckCircle2, Send, Users, HeartHandshake } from 'lucide-react';
+import { CheckCircle2, Send, HeartHandshake } from 'lucide-react';
 
 export default function RsvpForm() {
   const [formData, setFormData] = useState({

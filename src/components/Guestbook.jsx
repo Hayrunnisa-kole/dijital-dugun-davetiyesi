@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { MessageSquare, Heart, Plus, Trash2 } from 'lucide-react';
+import { MessageSquare, Plus, Trash2 } from 'lucide-react';
 
 export default function Guestbook({ messages, onAddMessage, onDeleteMessage, isAdminLoggedIn }) {
   const [name, setName] = useState('');
@@ -9,7 +9,7 @@ export default function Guestbook({ messages, onAddMessage, onDeleteMessage, isA
     e.preventDefault();
     if (!name.trim() || !text.trim()) return;
 
-    onAddMessage({ name, text });
+    onAddMessage({ name, message: text });
     setName('');
     setText('');
   };
@@ -60,19 +60,27 @@ export default function Guestbook({ messages, onAddMessage, onDeleteMessage, isA
               key={item.id} 
               className="glass-card" 
               style={{ 
-                padding: '1rem 1.25rem', 
+                padding: '1.25rem', 
                 display: 'flex', 
                 justifyContent: 'space-between', 
-                alignItems: 'center',
-                gap: '1rem'
+                alignItems: 'flex-start',
+                gap: '1rem',
+                borderLeft: '4px solid var(--primary-accent)'
               }}
             >
               <div style={{ textAlign: 'left', flex: 1 }}>
-                <h5 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.15rem', color: 'var(--text-main)', fontWeight: 600 }}>
-                  {item.name}
-                </h5>
-                <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginTop: '0.2rem' }}>
-                  {item.text}
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.3rem' }}>
+                  <h5 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.2rem', color: 'var(--text-main)', fontWeight: 700 }}>
+                    {item.name}
+                  </h5>
+                  {item.date && (
+                    <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600 }}>
+                      {item.date}
+                    </span>
+                  )}
+                </div>
+                <p style={{ fontSize: '1rem', color: 'var(--text-main)', fontStyle: 'italic', fontWeight: 500, lineHeight: 1.5 }}>
+                  "{item.message || item.text}"
                 </p>
               </div>
 
@@ -82,7 +90,7 @@ export default function Guestbook({ messages, onAddMessage, onDeleteMessage, isA
                   <button 
                     title="Mesajı Sil (Yönetici)"
                     className="btn-outline"
-                    style={{ padding: '0.35rem 0.6rem', color: '#e63946', borderColor: '#e63946', borderRadius: '12px' }}
+                    style={{ padding: '0.35rem 0.6rem', color: '#dc2626', borderColor: '#fca5a5', borderRadius: '10px', background: '#fff5f5' }}
                     onClick={() => onDeleteMessage(item.id)}
                   >
                     <Trash2 size={15} />
