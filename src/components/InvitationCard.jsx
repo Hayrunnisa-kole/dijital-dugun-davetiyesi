@@ -62,11 +62,10 @@ export default function InvitationCard({
     <div style={{ paddingBottom: '3rem', paddingTop: '0.25rem' }}>
       {/* Main Container Card */}
       <div 
-        className={isGoldScrollTheme ? "wedding-card gold-border-box" : "glass-card gold-border-box"} 
+        className={isGoldScrollTheme ? "wedding-card gold-border-box" : "theme1-watercolor-card gold-border-box"} 
         style={{ 
           maxWidth: '850px', 
           margin: '0.25rem auto', 
-          padding: '2.5rem 1.5rem', 
           textAlign: 'center',
           position: 'relative',
           overflow: 'hidden'

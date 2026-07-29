@@ -1,8 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
 
 :root {
-  /* Theme 1: Klasik Münevver (Warm Vintage Linen Paper & Terracotta Burgundy) - Default */
-  --bg-primary: #fcf8f2;
+  /* Theme 1: Klasik Münevver (White Embossed Floral Card & Burgundy Flowers Background) - Default */
+  --bg-primary: #f6ebd9;
   --bg-card: rgba(255, 255, 255, 0.94);
   --primary-accent: #9e2a2b;
   --primary-accent-hover: #781f20;
@@ -23,23 +23,35 @@
   --countdown-text: #ffffff;
 }
 
-/* Theme 1 Explicit: burgundy-wax */
-[data-theme="burgundy-wax"] {
-  --bg-primary: #fcf8f2;
-  --bg-card: rgba(255, 255, 255, 0.94);
-  --primary-accent: #9e2a2b;
-  --primary-accent-hover: #781f20;
-  --gold-foil: linear-gradient(135deg, #9e2a2b 0%, #c14345 50%, #781f20 100%);
-  --gold-glow: rgba(158, 42, 43, 0.25);
-  --text-main: #2b1e1a;
-  --text-muted: #6b5852;
-  --text-gold: #9e2a2b;
-  --border-gold: rgba(158, 42, 43, 0.3);
-  --envelope-bg: #3d101b;
-  --envelope-flap: #4d1523;
-  --envelope-inner: #ffffff;
-  --countdown-bg: #9e2a2b;
-  --countdown-text: #ffffff;
+/* Theme 1 Explicit: burgundy-wax (User Provided Burgundy Flowers Background) */
+[data-theme="burgundy-wax"] body {
+  background-color: #f6ebd9 !important; 
+  background-image: url('/theme1_burgundy_flowers.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important;
+}
+
+/* Theme 1 Text Container Card: User Provided White Embossed Floral Paper Texture */
+.theme1-watercolor-card {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  background-color: #ffffff !important;
+  background-image: url('/theme1_card_embossed.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  box-shadow: 0 20px 45px rgba(61, 16, 27, 0.25), 0 5px 15px rgba(0, 0, 0, 0.08);
+  border: 1.5px solid var(--border-gold);
+  border-radius: 16px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
 /* Theme 2: Mühürlü Parşömen Rulosu (Direct Unmodified User Code: #f2f4f8 Body & #FFF6DE Card) */
@@ -85,6 +97,7 @@ body {
 [data-theme="gold-scroll"] body {
   background-color: #f2f4f8 !important;
   font-family: 'Cormorant Garamond', serif !important;
+  background-image: none !important;
 }
 
 /* Glassmorphism & Card Utility */
@@ -549,7 +562,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-calligraphy);
+  font-family: 'Alex Brush', cursive;
   font-size: 1.8rem;
   font-weight: 700;
   color: #b38728;
